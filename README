@@ -1,0 +1,13 @@
+# Mandelbrot in Go
+you'll need:
+- go
+- git
+
+# Setup
+	git clone <url>
+	cd <cloned-folder>
+
+	make # compile
+	make run # compile and run
+	make clean # remove binary and image
+	make rebuild # clean and rebuild
